@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew Bliss Cafe</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="overlay"></div>
+    <div class="header-content">
+      <p class="eyebrow">Welcome to Brew Bliss Cafe</p>
+      <h1>Fresh Coffee, Happy Moments</h1>
+      <p class="hero-copy">A cozy place for handcrafted drinks, warm smiles, and delicious treats.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#menu">See the Menu</a>
+        <a class="btn btn-secondary" href="#contact">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section class="section about-section" id="about">
+      <div class="section-content">
+        <h2>About Brew Bliss</h2>
+        <p>At Brew Bliss Cafe, we believe every cup should be a moment of joy. Our baristas serve premium coffee, fresh pastries, and warm hospitality in a modern, relaxing space.</p>
+        <p>Whether you're starting your morning, taking an afternoon break, or catching up with friends, Brew Bliss is your neighborhood retreat.</p>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-header">
+        <h2>Popular Picks</h2>
+        <p>Handcrafted favorites made fresh every day.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="menu-card-image">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Caramel latte" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Caramel Latte</h3>
+            <span class="price">$5.50</span>
+            <p>Velvety espresso with caramel sweetness and creamy steamed milk.</p>
+            <button class="btn btn-tertiary order-btn">Order Now</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-image">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=800&q=80" alt="Vanilla cold brew" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Vanilla Cold Brew</h3>
+            <span class="price">$4.95</span>
+            <p>Chilled cold brew with a hint of vanilla for a smooth, refreshing sip.</p>
+            <button class="btn btn-tertiary order-btn">Order Now</button>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <div class="menu-card-image">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80" alt="Mocha coffee" />
+          </div>
+          <div class="menu-card-body">
+            <h3>Mocha Dream</h3>
+            <span class="price">$5.75</span>
+            <p>Rich espresso blended with chocolate and steamed milk for a cozy treat.</p>
+            <button class="btn btn-tertiary order-btn">Order Now</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-header">
+        <h2>Contact Us</h2>
+        <p>Have a question or want to say hello? Send us a message.</p>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="5" placeholder="Tell us what you'd like." required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-message" id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Brew Bliss Cafe • Crafted with care for every coffee lover.</p>
+    <div class="social-links">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">TikTok</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
